@@ -1,5 +1,5 @@
-/* Keeps the offline app on the laptop, so it opens with no internet. Build 2026.12.31-my5vjd3d */
-const CACHE = 'records-offline-2026.12.31-my5vjd3d';
+/* Keeps the offline app on the laptop, so it opens with no internet. Build 2026.12.31-my5wu2bb */
+const CACHE = 'records-offline-2026.12.31-my5wu2bb';
 const FILES = ['./', './index.html', './manifest.webmanifest', './icon-192.png', './icon-512.png', './maskable-512.png'].concat([]);
 
 self.addEventListener('install', e => {
